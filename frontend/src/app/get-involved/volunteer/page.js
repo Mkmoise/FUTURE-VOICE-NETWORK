@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import styles from "./page.module.css";
 
@@ -126,17 +125,24 @@ export default function VolunteerPage() {
         <div className={styles.container}>
           <div className={styles.closingContent}>
             <span className={styles.sectionLabel}>TAKE THE NEXT STEP</span>
-            <h2>Interested in volunteering?</h2>
+
+            <h2>Ready to make a difference?</h2>
+
             <p>
-              We would love to hear from people who want to contribute to
-              educational opportunities for young refugees. Get in touch with
-              our team to express your interest.
+              Whether you have time, knowledge or skills to share, your
+              contribution can help create better educational opportunities
+              for young refugees.
             </p>
 
-            <p className={styles.contactNote}>
-              Volunteer enquiries will be handled through our official contact
-              channel once it is available.
+            <p>
+              Interested in volunteering with Future Voice Network? Get in
+              touch with our team and let's explore how you can contribute.
             </p>
+
+            <Link href="/contact" className={styles.contactButton}>
+              Contact Us About Volunteering
+              <span aria-hidden="true"> →</span>
+            </Link>
 
             <Link href="/get-involved" className={styles.backLink}>
               <span aria-hidden="true">←</span> Back to Get Involved
