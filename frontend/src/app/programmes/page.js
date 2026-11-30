@@ -79,7 +79,7 @@ export default function ProgrammesPage() {
           </div>
         </div>
       </section>
-      
+
       {/* Programme Introduction */}
       <section className={`section ${styles.introduction}`}>
         <div className="container">
@@ -116,6 +116,66 @@ export default function ProgrammesPage() {
                 <p>{programme.description}</p>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Holiday Tuition Programme */}
+      <section className={styles.tuitionSection}>
+        <div className="container">
+          <div className={styles.tuitionContent}>
+            <span className={styles.eyebrow}>
+              LEARNING · GROWTH · OPPORTUNITY
+            </span>
+
+            <div className={styles.tuitionStatus}>
+              <span className={styles.statusDot}></span>
+              <span className={styles.statusText}>NOW OPEN</span>
+              <span className={styles.statusMessage}>
+                Let the learning begin!
+              </span>
+            </div>
+            <h2>
+              
+              <span className={styles.tuitionHighlight}>
+                Holiday Tuition Programme
+              </span>
+            </h2>
+
+            <p>
+              Future Voice Network is providing students with an opportunity
+              to continue learning during{" "}
+              <span className={styles.textHighlight}>school holidays</span>,
+              strengthen their academic foundation and prepare for the school
+              term ahead.
+            </p>
+
+            <div className={styles.tuitionVenue}>
+              <strong>Tuition Venue</strong>
+              <p>
+                <span className={styles.venueHighlight}>Lindser</span>, near
+                Victors Chapel, Githurai 45.
+              </p>
+            </div>
+
+            <div className={styles.tuitionImage}>
+              <Image
+                src="/logos/fvn-tuition.table.jpeg"
+                alt="Future Voice Network holiday tuition programme information"
+                width={1200}
+                height={900}
+                className={styles.tuitionTable}
+              />
+              <div className={styles.tuitionEnquiry}>
+                <p>
+                  For further information, please feel free to get in touch with us.
+                </p>
+
+                <Link href="/contact" className={styles.tuitionEnquiryButton}>
+                  Enquire About Tuition
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
