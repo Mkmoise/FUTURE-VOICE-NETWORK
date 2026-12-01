@@ -136,7 +136,7 @@ export default function VolunteerPage() {
 
             <p>
               Interested in volunteering with Future Voice Network? Get in
-              touch with our team and let's explore how you can contribute.
+              touch with our team and let&apos;s explore how you can contribute.
             </p>
 
             <Link href="/contact" className={styles.contactButton}>

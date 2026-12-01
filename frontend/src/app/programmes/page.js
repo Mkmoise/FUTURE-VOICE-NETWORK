@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./page.module.css";
+import LearningGallery from "./LearningGallery";
 
 export const metadata = {
   title: "Our Programmes",
@@ -179,6 +180,9 @@ export default function ProgrammesPage() {
           </div>
         </div>
       </section>
+
+      {/* Learning in Action Gallery */}
+      <LearningGallery />
 
       {/* Our Approach */}
       <section className={styles.approach}>
