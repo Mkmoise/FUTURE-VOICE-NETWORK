@@ -86,7 +86,7 @@ export default function AboutPage() {
           {/* First paragraphs — right column */}
           <div className={styles.storyText}>
             <p>
-              Future Voice Network was established on 23 August 2025 by
+              Future Voice Network was established on <strong>23 August 2025</strong><br></br> by
               refugee students studying at different universities in Kenya.
               The founders came together after recognizing the educational
               challenges facing young refugees and the limited access,
