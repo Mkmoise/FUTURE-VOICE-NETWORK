@@ -160,8 +160,9 @@ export default function ProgrammesPage() {
             </div>
 
             <div className={styles.tuitionImage}>
+            <h2>Week Two Timetable</h2>
               <Image
-                src="/logos/fvn-tuition.table.jpeg"
+                src="/logos/fvn-timetableWEEK2.jpeg"
                 alt="Future Voice Network holiday tuition programme information"
                 width={1200}
                 height={900}

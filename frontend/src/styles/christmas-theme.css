@@ -1,0 +1,66 @@
+:root {
+  --christmas-midnight: #262a2f;
+  --christmas-blue: #242f3b;
+  --christmas-blue-light: #212a31;
+  --christmas-gold: #f5d27b;
+  --christmas-gold-dark: #d5ad54;
+  --christmas-ivory: #f5f5f0;
+  --christmas-white: #ffffff;
+  --christmas-glow: 0 0 18px rgba(245, 210, 123, 0.18);
+}
+
+Festive background
+body {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(213, 173, 84, 0.09), transparent 32%),
+    radial-gradient(ellipse at 90% 15%, rgba(36, 81, 122, 0.08), transparent 35%),
+    var(--background);
+}
+
+
+
+/* Festive navigation */
+.site-header {
+  background: linear-gradient(
+    110deg,
+    var(--christmas-midnight),
+    var(--christmas-blue),
+    var(--christmas-midnight)
+  );
+  border-bottom: 2px solid var(--christmas-gold-dark);
+  box-shadow: 0 5px 20px rgba(6, 21, 43, 0.12);
+}
+
+.main-navigation a {
+  color: var(--christmas-ivory);
+}
+
+.main-navigation a:hover {
+  color: var(--christmas-gold);
+  text-shadow: var(--christmas-glow);
+}
+
+/* Festive footer */
+.site-footer {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(213, 173, 84, 0.12), transparent 55%),
+    linear-gradient(120deg, var(--christmas-midnight), var(--christmas-blue));
+  border-top: 2px solid var(--christmas-gold-dark);
+}
+
+.footer-links h2,
+.footer-mission h2 {
+  color: var(--christmas-gold);
+}
+
+.footer-social-icon:hover {
+  color: var(--christmas-gold);
+  filter: drop-shadow(0 0 5px rgba(245, 210, 123, 0.5));
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline-color: var(--christmas-gold);
+}
+

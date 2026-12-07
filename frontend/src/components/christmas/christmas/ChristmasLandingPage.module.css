@@ -1,0 +1,364 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+  color: #f8f6f0;
+  background:
+    radial-gradient(
+      circle at 50% 25%,
+      #183c63 0%,
+      #0b2342 48%,
+      #06152b 100%
+    );
+}
+
+.skyGlow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 50% 20%,
+      rgba(91, 139, 190, 0.16),
+      transparent 60%
+    );
+}
+
+
+.content {
+  position: relative;
+  z-index: 2;
+}
+
+.fireworksCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.snowfall span {
+  position: absolute;
+  top: -15px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 7px rgba(255, 255, 255, 0.65);
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  from {
+    transform: translate3d(0, -10px, 0);
+  }
+  to {
+    transform: translate3d(25px, 105vh, 0);
+  }
+}
+
+.hero {
+  position: relative;
+  min-height: 690px;
+  min-height: min(790px, calc(100svh - 90px));
+  padding: 110px 24px 75px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  color: #dfbd70;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.decorativeStar {
+  margin: 34px 0 18px;
+  color: #e7c779;
+  font-size: 28px;
+  text-shadow: 0 0 22px rgba(231, 199, 121, 0.65);
+}
+
+.hero h1 {
+  max-width: 900px;
+  margin: 0;
+  color: #fffaf0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(48px, 7.2vw, 91px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -2px;
+  text-shadow: 0 4px 35px rgba(0, 0, 0, 0.22);
+}
+
+.hero h1 span {
+  display: block;
+  color: #e7c779;
+  font-style: italic;
+}
+
+.heroMessage {
+  max-width: 570px;
+  margin: 30px auto 0;
+  color: rgba(245, 247, 255, 0.85);
+  font-size: clamp(15px, 1.7vw, 19px);
+  line-height: 1.8;
+}
+
+.heroRule {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 35px 0 20px;
+}
+
+.heroRule > span:not(.ruleStar) {
+  width: 55px;
+  height: 1px;
+  background: rgba(223, 189, 112, 0.6);
+}
+
+.ruleStar {
+  color: #e7c779;
+  font-size: 13px;
+}
+
+.heroFootnote {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2.3px;
+}
+
+.heroFootnote span {
+  padding: 0 7px;
+  color: #e7c779;
+}
+
+.scrollCue {
+  position: absolute;
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.scrollArrow {
+  color: #e7c779;
+  font-size: 20px;
+  animation: gentleDown 1.8s ease-in-out infinite;
+}
+
+@keyframes gentleDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.controls {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 5;
+  display: flex;
+  gap: 10px;
+}
+
+.launchButton,
+.pauseButton {
+  min-height: 42px;
+  padding: 0 17px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.launchButton {
+  border: 1px solid #e1bd6d;
+  background: #d5ad54;
+  color: #10213b;
+}
+
+.launchButton:hover,
+.pauseButton:hover {
+  transform: translateY(-2px);
+}
+
+.pauseButton {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(7, 19, 41, 0.75);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+
+.messageSection,
+.closingSection {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 105px 28px;
+  text-align: center;
+}
+
+.messageSection {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sectionEyebrow {
+  margin-bottom: 22px;
+}
+
+.messageSection h2,
+.closingSection h2 {
+  margin: 0 auto 25px;
+  color: #f5e5bd;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4.2vw, 49px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.messageText,
+.closingSection > p:not(.closingWish) {
+  max-width: 720px;
+  margin: 0 auto 20px;
+  color: rgba(242, 245, 252, 0.78);
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.closingSection {
+  padding-top: 60px;
+  padding-bottom: 115px;
+}
+
+.closingStar {
+  margin-bottom: 22px;
+  color: #e7c779;
+  font-size: 35px;
+  text-shadow: 0 0 24px rgba(231, 199, 121, 0.5);
+}
+
+.closingWish {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 35px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.closingWish span {
+  color: #e7c779;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.footer {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 25px max(28px, calc((100% - 1200px) / 2));
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  color: rgba(255, 255, 255, 0.53);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.footer span:first-child {
+  color: #dfbd70;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 690px;
+    min-height: min(760px, calc(100svh - 120px));
+    padding: 90px 22px 85px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .heroMessage {
+    max-width: 440px;
+    line-height: 1.7;
+  }
+
+  .heroFootnote {
+    max-width: 300px;
+    line-height: 2;
+  }
+
+  .messageSection,
+  .closingSection {
+    padding: 80px 24px;
+  }
+
+  .messageText,
+  .closingSection > p:not(.closingWish) {
+    font-size: 15px;
+  }
+
+  .controls {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .launchButton,
+  .pauseButton {
+    min-height: 40px;
+    padding: 0 13px;
+    font-size: 11px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 20px 75px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall span,
+  .scrollArrow {
+    animation: none;
+  }
+
+  .launchButton,
+  .pauseButton {
+    transition: none;
+  }
+}
