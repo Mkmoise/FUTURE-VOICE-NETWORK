@@ -10,6 +10,7 @@ export default function SiteChrome({ children }) {
   const pathname = usePathname();
 
   const isChristmas =
+    pathname === "/" ||
     pathname === "/christmas" ||
     pathname.startsWith("/christmas/");
 
