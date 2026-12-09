@@ -1,7 +1,10 @@
 :root {
-  --christmas-midnight: #262a2f;
+    --christmas-midnight: #273c57;
+  --christmas-blue: #3a7abe;
+  --christmas-blue-light: #22394d;
+  /* --christmas-midnight: #262a2f;
   --christmas-blue: #242f3b;
-  --christmas-blue-light: #212a31;
+  --christmas-blue-light: #212a31; */
   --christmas-gold: #f5d27b;
   --christmas-gold-dark: #d5ad54;
   --christmas-ivory: #f5f5f0;
