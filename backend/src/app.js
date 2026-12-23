@@ -4,6 +4,7 @@ import cors from "cors";
 import prisma from "./config/database.js";
 
 const app = express();
+app.set("trust proxy", 1);
 const volunteerLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
   limit: 5, // Limit each IP to 5 requests per windowMs
