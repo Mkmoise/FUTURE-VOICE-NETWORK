@@ -26,3 +26,12 @@ Thumbs.db
 
 # Editor
 .vscode/
+
+# Generated Prisma Client
+/backend/src/generated/prisma/
+
+# Prisma development-agent files
+/frontend/.agents/
+/frontend/.claude/
+/frontend/.windsurf/
+/frontend/skills-lock.json

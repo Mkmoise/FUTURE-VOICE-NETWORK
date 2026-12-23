@@ -1,3 +1,4 @@
+import VolunteerApplication from "./VolunteerApplication";
 import Link from "next/link";
 import styles from "./page.module.css";
 
@@ -79,6 +80,8 @@ export default function VolunteerPage() {
           </div>
         </div>
       </section>
+
+      <VolunteerApplication />
 
       <section
         className={styles.areas}
